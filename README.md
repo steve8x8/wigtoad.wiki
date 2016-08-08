@@ -1,11 +1,11 @@
 # WigToad 0.0.1 by Steve Sixty-Four, based on work by Thomas Stromberg and The GeoToad Project (c) 2002 - 2014 #
 
-# Table of Contents: #
-    * [About WigToad](#about-wigtoad)
-    * [System Requirements](#system-requirements)
-    * [Getting Started](#getting-started)
-    * [Command-Line Syntax](#command-line-syntax)
-    * [Command-Line Examples](#command-line-examples)
+## Table of Contents: ##
+  * [About WigToad](#about-wigtoad)
+  * [System Requirements](#system-requirements)
+  * [Getting Started](#getting-started)
+  * [Command-Line Syntax](#command-line-syntax)
+  * [Command-Line Examples](#command-line-examples)
 
 GeoToad lacks support to download Wherigo cartridges. WigToad will download Wherigos.
 

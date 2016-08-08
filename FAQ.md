@@ -1,8 +1,8 @@
 # Questions and Answers: #
 
-# Table of Contents: #
-    * [How do you ...?](#how-do-you-)
-    * [How to contact developers?](#how-to-contact-developers)
+## Table of Contents: ##
+  * [How do you ...?](#how-do-you-)
+  * [How to contact developers?](#how-to-contact-developers)
 
 ## How do you ...? ##
 Hmm, as long as you don't ask a full question, there'll be no proper answer, right?
