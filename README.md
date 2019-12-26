@@ -1,4 +1,4 @@
-# WigToad 0.0.1 by Steve Sixty-Four, based on work by Thomas Stromberg and The GeoToad Project (c) 2002 - 2014 #
+# WigToad 0.1.0 by Steve Sixty-Four, based on work by Thomas Stromberg and The GeoToad Project (c) 2002 - 2019 #
 
 ## Table of Contents: ##
   * [About WigToad](#about-wigtoad)
@@ -8,6 +8,7 @@
   * [Command-Line Examples](#command-line-examples)
 
 GeoToad lacks support to download Wherigo cartridges. WigToad will download Wherigos.
+(Nowadays, both c:geo and WhereYouGo can do that dirty work, too.)
 
 
 ## About WigToad ##
@@ -16,14 +17,14 @@ the wherigo.com website.
 
 
 ## System Requirements ##
-  * Windows
+  * Windows (untested)
     * Windows 98 or Higher
-  * Mac OS
+  * Mac OS (untested)
     * Mac OS X 10.4 or Higher
   * Other Operating Systems
     * You may need to install Ruby before running WigToad.
       * RedHat/Fedora Linux: built-in
-      * Debian/Ubuntu Linux: **`apt-get install ruby libopenssl-ruby`**, then **`dpkg -i geotoad_*.deb`**
+      * Debian/Ubuntu Linux: **`apt-get install ruby libruby`**, then **`dpkg -i wigtoad_*.deb`**
       * FreeBSD: **`pkg_add -r ruby`**
 
 

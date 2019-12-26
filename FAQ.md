@@ -10,5 +10,6 @@ Hmm, as long as you don't ask a full question, there'll be no proper answer, rig
 
 ## How to contact developers? ##
 If you think you found a bug:
-You may now reach us via Twitter: `@GeoToad_`
-(note the underscore at the end of the twitter name!)
+There's an email address in the output of `git log`.
+
+You may no longer reach us via Twitter: `@GeoToad_` is not maintained anymore.
