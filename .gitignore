@@ -1,1 +1,8 @@
+*.txt
+*.OLD
+*.TMP
+*.NEW
+VERSION
+*.URL
+*/
 /.*
